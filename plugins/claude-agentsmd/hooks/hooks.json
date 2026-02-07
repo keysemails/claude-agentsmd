@@ -1,6 +1,18 @@
 {
-  "description": "Syncs AGENTS.md files to CLAUDE.md before each prompt",
+  "description": "Syncs AGENTS.md files to CLAUDE.md at session start and before each prompt",
   "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash ${CLAUDE_PLUGIN_ROOT}/hooks/scripts/sync-agents-md.sh",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
     "UserPromptSubmit": [
       {
         "matcher": "",
