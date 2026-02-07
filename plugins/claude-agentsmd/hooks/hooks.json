@@ -1,5 +1,5 @@
 {
-  "description": "Syncs AGENTS.md files to CLAUDE.md at session start and before each prompt",
+  "description": "Syncs AGENTS.md files to CLAUDE.md and injects content into context",
   "hooks": {
     "SessionStart": [
       {
@@ -7,7 +7,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "bash ${CLAUDE_PLUGIN_ROOT}/hooks/scripts/sync-agents-md.sh",
+            "command": "bash ${CLAUDE_PLUGIN_ROOT}/hooks/scripts/inject-agents-md.sh",
             "timeout": 10
           }
         ]

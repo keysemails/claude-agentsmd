@@ -11,7 +11,7 @@
       "name": "claude-agentsmd",
       "source": "./plugins/claude-agentsmd",
       "description": "Syncs all AGENTS.md files to CLAUDE.md (recursively) and adds CLAUDE.md to .gitignore. Useful when your tooling uses AGENTS.md but Claude Code reads CLAUDE.md.",
-      "version": "0.0.3",
+      "version": "0.0.4",
       "category": "productivity"
     }
   ]
