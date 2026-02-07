@@ -19,7 +19,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "bash ${CLAUDE_PLUGIN_ROOT}/hooks/scripts/sync-agents-md.sh",
+            "command": "bash ${CLAUDE_PLUGIN_ROOT}/hooks/scripts/inject-agents-md.sh",
             "timeout": 10
           }
         ]
