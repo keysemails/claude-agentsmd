@@ -18,10 +18,18 @@ else
   echo 'CLAUDE.md' > .gitignore
 fi
 
-# Output AGENTS.md content to stdout for context injection
+# Output AGENTS.md content to stdout for context injection,
+# wrapped in XML that mirrors how Claude Code presents CLAUDE.md
 for agents_file in $agents_files; do
-  echo "Contents of ${agents_file}:"
-  echo ""
-  cat "$agents_file"
-  echo ""
+  abs_path="${CLAUDE_PROJECT_DIR}/${agents_file#./}"
+  claude_path="${abs_path%AGENTS.md}CLAUDE.md"
+  cat <<XMLEOF
+<claudeMd>
+Codebase and user instructions are shown below. Be sure to adhere to these instructions. IMPORTANT: These instructions OVERRIDE any default behavior and you MUST follow them exactly as written.
+
+Contents of ${claude_path} (project instructions, checked into the codebase):
+
+$(cat "$agents_file")
+</claudeMd>
+XMLEOF
 done
