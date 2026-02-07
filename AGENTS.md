@@ -1,5 +1,8 @@
 ## Git Workflow
 
-- Always commit your changes when you have completed a task or reached a logical stopping point
-- Use clear, descriptive commit messages that explain what was done and why
-- Ensure the working directory is clean (all changes committed) before ending your session
+- After every completed task or logical stopping point, run the full sync cycle:
+  1. Commit all changes with a clear, descriptive message explaining what was done and why
+  2. Pull from the remote with rebase (`git pull --rebase`)
+  3. Push to the remote (`git push`)
+- If the rebase produces conflicts, resolve them, then continue the rebase and push
+- Ensure the working directory is clean and in sync with the remote before ending your session
