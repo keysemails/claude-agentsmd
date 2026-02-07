@@ -8,5 +8,5 @@
   },
   "repository": "https://github.com/intellectronica/claude-agentsmd",
   "license": "CC0-1.0",
-  "keywords": ["agents", "claude", "sync", "hooks", "claude-code"]
+  "keywords": ["agents.md", "claude", "claude-code", "hooks"]
 }
