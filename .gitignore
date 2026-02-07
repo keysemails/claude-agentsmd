@@ -45,3 +45,6 @@ ENV/
 *~
 *.sublime-project
 *.sublime-workspace
+
+# Project
+tmp/
