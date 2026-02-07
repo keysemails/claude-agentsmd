@@ -1,0 +1,12 @@
+{
+  "name": "claude-agentsmd",
+  "description": "Syncs all AGENTS.md files to CLAUDE.md (recursively) and adds CLAUDE.md to .gitignore. Useful when your tooling uses AGENTS.md but Claude Code reads CLAUDE.md.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Eleanor Berger",
+    "url": "https://github.com/eleanorberger"
+  },
+  "repository": "https://github.com/eleanorberger/claude-agentsmd",
+  "license": "MIT",
+  "keywords": ["agents", "claude", "sync", "hooks", "claude-code"]
+}
