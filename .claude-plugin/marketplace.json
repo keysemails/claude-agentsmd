@@ -1,0 +1,18 @@
+{
+  "name": "intellectronica-claude-agentsmd",
+  "owner": {
+    "name": "Eleanor Berger",
+    "email": ""
+  },
+  "plugins": [
+    {
+      "name": "claude-agentsmd",
+      "source": ".",
+      "description": "Syncs all AGENTS.md files to CLAUDE.md (recursively) and adds CLAUDE.md to .gitignore. Useful when your tooling uses AGENTS.md but Claude Code reads CLAUDE.md.",
+      "version": "0.0.1",
+      "author": {
+        "name": "Eleanor Berger"
+      }
+    }
+  ]
+}
