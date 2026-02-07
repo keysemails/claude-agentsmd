@@ -6,7 +6,7 @@
     "name": "Eleanor Berger",
     "url": "https://intellectronica.net"
   },
-  "repository": "https://github.com/eleanorberger/claude-agentsmd",
+  "repository": "https://github.com/intellectronica/claude-agentsmd",
   "license": "CC0-1.0",
   "keywords": ["agents", "claude", "sync", "hooks", "claude-code"]
 }
