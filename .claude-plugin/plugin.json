@@ -7,6 +7,6 @@
     "url": "https://github.com/eleanorberger"
   },
   "repository": "https://github.com/eleanorberger/claude-agentsmd",
-  "license": "MIT",
+  "license": "CC0-1.0",
   "keywords": ["agents", "claude", "sync", "hooks", "claude-code"]
 }

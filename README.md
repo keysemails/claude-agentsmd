@@ -47,4 +47,4 @@ The hook has a 10-second timeout and produces no output on success.
 
 ## Licence
 
-MIT
+CC0 1.0 Universal
