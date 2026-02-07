@@ -18,7 +18,7 @@ Some tools and workflows standardise on `AGENTS.md` for agent instructions. Clau
 
 ```bash
 /plugin marketplace add intellectronica/claude-agentsmd
-/plugin install claude-agentsmd@claude-agentsmd
+/plugin install claude-agentsmd@intellectronica-claude-agentsmd
 ```
 
 ### Local testing
