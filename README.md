@@ -24,8 +24,8 @@ Some tools and workflows standardise on `AGENTS.md` for agent instructions. Clau
 ### Local testing
 
 ```bash
-/plugin marketplace add /path/to/directory-containing-this-plugin
-/plugin install claude-agentsmd@your-marketplace-name
+/plugin marketplace add /path/to/claude-agentsmd
+/plugin install claude-agentsmd@intellectronica-claude-agentsmd
 ```
 
 Then restart Claude Code.
