@@ -17,7 +17,7 @@ Some tools and workflows standardise on `AGENTS.md` for agent instructions. Clau
 ### From a marketplace
 
 ```bash
-/plugin marketplace add eleanorberger/claude-agentsmd
+/plugin marketplace add intellectronica/claude-agentsmd
 /plugin install claude-agentsmd@claude-agentsmd
 ```
 
